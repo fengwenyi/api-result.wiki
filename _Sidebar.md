@@ -1,1 +1,1 @@
-[2.x](./2.x)
+[2.X](./Api Result 2.X Release Notes)
