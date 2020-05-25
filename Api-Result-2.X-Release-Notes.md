@@ -91,78 +91,102 @@
 
 
 
-### ResultHelper
+## ResultHelper
 
-ResultHelper是与ResultModel对应的
+`ResultHelper` 与 `ResultModel` 对应
 
 
 
-- #### success(String message)
+### success(String message)
 
 成功，携带描述信息
 
 
 
-- #### success(String message, T data)
+### success(String message, T data)
 
 成功，携带描述信息和数据
 
 
 
-- #### error(String message)
+### error(String message)
 
 错误，携带详细的描述信息
 
 
 
-### ApiResultHelper
+## ResultApiHelper
 
-ApiResultHelper是与ApiResultModel对应的
+`ResultApiHelper` 与 `ResultApiModel` 对应的
 
 
 
-- #### success(S code, String message)
+### success(S code, String message)
 
 成功，携带返回码和描述信息
 
 
 
-- #### success(S code, String message, T data)
+### success(S code, String message, T data)
 
 成功，携带返回码、描述信息和数据
 
 
 
-- #### error(S code, String message)
+### error(S code, String message)
 
 错误，携带错误码和详细描述信息
 
 
 
-### PageResultHelper
+## ResultPageHelper
 
-PageResultHelper是与PageResultModel对应的
+`ResultPageHelper` 与 `ResultPageModel` 对应
 
 
 
-- #### success(String message)
+### success(String message)
 
 成功，携带描述信息
 
 
 
-- #### success(String message, T data)
+### success(String message, T data)
 
 成功，携带描述信息和数据
 
 
 
-- #### success(String message, T data, long total, int size, long pages, long current)
+### success(String message, T data, Long totalElements, Long totalPages, Integer pageSize, Long currentPage)
 
 成功，携带描述信息、数据、总数、每页条数、总页数、当前页
 
 
 
-- #### error(String message)
+### error(String message)
+
+错误，携带详细的描述信息
+
+
+
+## ResultApiPageHelper
+
+`ResultApiPageHelper` 与 `ResultApiPageModel` 对应
+
+
+
+### success(C code, String message)
+
+成功，携带描述信息
+
+
+
+### success(C code, String message, T data, Long totalElements, Long totalPages, Integer pageSize, Long currentPage)
+
+成功，携带描述信息、数据、总数、每页条数、总页数、当前页
+
+
+
+### error(C code, String message)
 
 错误，携带详细的描述信息
