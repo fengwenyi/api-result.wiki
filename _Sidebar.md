@@ -1,1 +1,1 @@
-[2.X](Api Result 2.X Release Notes)
+[2.X](./Api%20Result%202.X%20Release%20Notes)
