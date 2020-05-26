@@ -87,9 +87,6 @@
 
 # 第二部分：Helper工具类介绍
 
-帮助我们操作实体类，具体有哪些helper呢？如下：
-
-
 
 ## ResultHelper
 
@@ -117,7 +114,7 @@
 
 ## ResultApiHelper
 
-`ResultApiHelper` 与 `ResultApiModel` 对应的
+`ResultApiHelper` 与 `ResultApiModel` 对应
 
 
 
