@@ -3,4 +3,6 @@ Api Result，是一套API接口返回结果规范化解决方案。它是在实�
 
 ## Release Notes
 
-- [v2.X](./Api%20Result%202.X%20Release%20Notes)
+- [v2.1.X](./Api%20Result%202.1.X%20Release%20Notes)
+
+- [v2.2.X](./Api%20Result%202.2.X%20Release%20Notes)
